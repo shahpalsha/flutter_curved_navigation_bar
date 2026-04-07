@@ -38,7 +38,7 @@ Add dependency in your `pubspec.yaml`
 ```
 dependencies:
   flutter_curved_navigation_bar:
-    path: 
+    path: https://github.com/Excelsior-Technologies-Community/flutter_curved_navigation_bar/tree/stage 
 ```
 Then run:
 
@@ -50,6 +50,7 @@ flutter pub get
 
 ## 🎬 Preview
 
+https://github.com/user-attachments/assets/d4367380-5685-4675-8a0d-5cdd3848ddbc
 
 ---
 
