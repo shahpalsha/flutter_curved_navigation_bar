@@ -34,6 +34,7 @@ class _MyAppState extends State<MyApp> {
         backgroundColor: Colors.grey.shade100,
         body: pages[currentIndex],
         bottomNavigationBar: FlutterCurvedNavigationBar(
+          height: 85,
           initialIndex: currentIndex,
           onTap: (index) {
             setState(() {

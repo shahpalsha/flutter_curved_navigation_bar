@@ -25,7 +25,7 @@ class FlutterCurvedNavigationBar extends StatefulWidget {
     this.barColor = const Color(0xFF009688),
     this.selectedItemColor = Colors.white,
     this.unselectedItemColor = Colors.white70,
-    this.height = 70,
+    this.height = 85,
     this.animation = const CurvedNavigationAnimation(),
   }) : assert(items.length >= 2);
 
@@ -63,7 +63,7 @@ class _FlutterCurvedNavigationBarState
   @override
   Widget build(BuildContext context) {
     return SizedBox(
-      height: widget.height + 10,
+      height: widget.height + 15,
       child: Stack(
         alignment: Alignment.bottomCenter,
         children: [
@@ -95,7 +95,7 @@ class _FlutterCurvedNavigationBarState
                           AnimatedContainer(
                             duration: widget.animation.duration,
                             curve: widget.animation.curve,
-                            padding: EdgeInsets.all(isSelected ? 14 : 10),
+                            padding: EdgeInsets.all(isSelected ? 10 : 8),
                             decoration: BoxDecoration(
                               color: isSelected
                                   ? widget.selectedItemColor.withOpacity(0.15)
@@ -107,20 +107,21 @@ class _FlutterCurvedNavigationBarState
                                 color: isSelected
                                     ? widget.selectedItemColor
                                     : widget.unselectedItemColor,
-                                size: isSelected ? 30 : 24,
+                                size: isSelected ? 28 : 22,
                               ),
                               child: item.icon,
                             ),
                           ),
                           if (item.label != null) ...[
-                            const SizedBox(height: 4),
+                            const SizedBox(height: 2),
                             Text(
                               item.label!,
+                              overflow: TextOverflow.ellipsis,
                               style: TextStyle(
                                 color: isSelected
                                     ? widget.selectedItemColor
                                     : widget.unselectedItemColor,
-                                fontSize: 12,
+                                fontSize: 11,
                                 fontWeight: isSelected
                                     ? FontWeight.bold
                                     : FontWeight.normal,
